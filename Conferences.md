@@ -1,4 +1,4 @@
-### Potential conferences
+## 2015
 
 Conference | Dates | Location | Overview
 -----------|-------|----------|---------
