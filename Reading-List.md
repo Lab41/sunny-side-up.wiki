@@ -1,5 +1,7 @@
 - [Deep Learning in Neural Networks: An Overview](http://arxiv.org/pdf/1404.7828v4.pdf) (2014): In recent years, deep artificial neural networks (including recurrent ones) have won numerous contests in pattern recognition and machine learning. This historical survey compactly summarises relevant work, much of it from the previous millennium. Shallow and deep learners are distinguished by the depth of their credit assignment paths, which are chains of possibly learnable, causal links between actions and effects. I review deep supervised learning (also recapitulating the history of backpropagation), unsupervised learning, reinforcement learning & evolutionary computation, and indirect search for short programs encoding deep and large networks.
 
+- [Stanford CS224d: Deep Learning for Natural Language Processing](http://cs224d.stanford.edu/syllabus.html) (2015): Suggested Readings, Lecture Notes, Slides, and Video for multiple topics in NLP, Deep Learning, and Neural Networks
+
 - [Deep Machine Learning — A New Frontier in Artificial Intelligence Research](http://web.eecs.utk.edu/~itamar/Papers/DML_Arel_2010.pdf) (2010): This article provides an overview of
 the mainstream deep learning approaches and research directions proposed over the past decade. It is important to emphasize that each approach has strengths and weaknesses, depending on the application and context in which it is being used. Thus, this article presents a summary on the current state of the
 deep machine learning field and some perspective into how it may evolve. 
