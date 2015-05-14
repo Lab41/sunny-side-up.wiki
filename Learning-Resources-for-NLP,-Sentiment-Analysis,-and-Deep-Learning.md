@@ -1,10 +1,10 @@
 ### Table of Contents
 This resource page contains several types of material for gaining a better understanding of Natural Language Processing (NLP), Sentiment Analytis, and/or Deep Learning techniques:
-- [Resource Lists]()
-- [Overviews & Blogs]()
-- [Tutorials]()
-- [Books]()
-- [Classes]()
+- [Resource Lists](#Resource Lists)
+- [Overviews & Blogs](#Overviews & Blogs)
+- [Tutorials](#Tutorials)
+- [Books](#Books)
+- [Classes](#Classes)
 
 
 
