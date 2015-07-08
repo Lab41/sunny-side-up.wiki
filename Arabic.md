@@ -33,7 +33,7 @@ OCA: Opinion corpus for Arabic
 http://sinai.ujaen.es/en/?s=oca&submit=Search
 http://repository.dlsi.ua.es/694/1/21598_ftp.pdf
  
-Movie star ratings… not terribly useful, with other resources now available
+Movies, star ratings…
  
 Rushdi-Saleh, Mohammed and Martín-Valdivia, M.T. and Ureña-López, L.A. and Perea-Ortega, José M. (2011) OCA: Opinion corpus for Arabic. Journal of the American Society for Information Science and Technology . ISSN 1532-2890
  
@@ -59,8 +59,7 @@ Words from newswire, Wikipedia, and web forums and labeled {POS,NEG,NEUT}
 
 Linguistic Inquiry and Word Count (LIWC) – Arabic Dictionary
 http://www.liwc.net/
- 
-TRANSLATED FROM ENGLISH, NOT EMPIRICALLY VALIDATED.
+Translated from English, and not empirically validated.
  
 ***
 
