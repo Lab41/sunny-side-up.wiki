@@ -13,12 +13,16 @@ drs
 * madrasa (a place of studying)
 
 The bad:
-* Arabic vowels are optional.  In formal (religious) text, they're written, but in casual writing they are usually not.  They provide a signal to word sense, but most NLP researchers just strip them out in a normalization process.
+* The semantic field may cause problems in a character-based NN system.  We saw one system tested on English and Chinese.  English and Chinese both have concatenative systems where "morphemes" (bits of the word that have meaning) are added to the end of the word (cat+s=cats). Bits of meaning can be interspersed with the Arabic word.  A possible hack is to shift these characters to the end of the word to treat it like a suffix.  The right way to do it is probably a NN architecture with short term memory.
+* Arabic vowels are optional in written text.  In formal (religious) text, they're written, but in casual writing they are usually not.  They provide a signal to word sense, tense, and aspect, but most NLP researchers just strip them out in a normalization process.
+* Those Arabic vowels are often used as part of the pattern in the root and pattern system.  
 * Prepositions, determiners, conjunctions, and other word types may be attached to the word.  An Arabic tokenizer is typically used to separate these off.
 
 1. bimaktab (in an office - bi+maktab) 
 2. almaktab (the office - al+maktab)
 3. bilmaktab (in the office - bi+al+maktab)
+
+While 
 
 # Arabic-specific tools
 MADAMIRA
