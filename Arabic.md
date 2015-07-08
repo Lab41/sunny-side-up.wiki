@@ -14,12 +14,13 @@ d-r-s
 
 The bad:
 * The semantic field may cause problems in a character-based NN system.  We saw one system tested on English and Chinese.  English and Chinese both have concatenative systems where "morphemes" (bits of the word that have meaning) are added to the end of the word (dog+s=dogs). Bits of meaning can be interspersed with the Arabic word (k-t-b+a-a=kataba).  A possible hack is to shift these characters to the end of the word to treat it like a suffix (ktbaa).  The right way to do it is probably a NN architecture with short term memory.
-* Arabic vowels are optional in written text.  In formal (religious) text, they're written, but in casual writing they are usually not.  The vowels provide a signal to word sense, tense, and aspect, but most NLP researchers just strip them out in a normalization process.  So this makes kataba and kitab sometimes look the same.
+* Arabic vowels are optional in written text.  In formal (religious) text, they're written, but in informal writing they are usually not.  The vowels provide a signal to word sense, tense, and aspect, but most NLP researchers just strip them out in a normalization process.  So while a human reader would be able to distinguish kataba and kitab, to a program they may both look like ktb.
 * Prepositions, determiners, conjunctions, and other word types may be attached to the word as prefixes.  An Arabic tokenizer is typically used to separate these off.
 
 1. bimaktab (in an office - bi+maktab) 
 2. almaktab (the office - al+maktab)
 3. bilmaktab (in the office - bi+al+maktab)
+* Informal Arabic is sometimes written in Latin script (20-35%), using an unstandardized alphabet. To process this, it would need to be converted back/normalized to Arabic script for processing.  So when you're collecting "Arabic" on Twitter, understand you're only catching ~ 65%-80% of what's out there.)
 
 # Arabic NLP tools
 MADAMIRA
