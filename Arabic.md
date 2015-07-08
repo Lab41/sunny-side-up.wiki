@@ -1,5 +1,38 @@
-# Arabic-specific issues
+# Arabic-specific
 
+The good:
+* Root-and-pattern morphology allows you to determine semantically related words easily.  Typically in Arabic NLP processes, you would run the text through a morphological analyzer to break down the word into its component pieces and tell you the parts of speech.
+
+ktb
+kataba (he wrote)
+maktab (office)
+kitab (book)
+
+drs
+darasa (he studied)
+madrasa (a place of studying)
+
+The bad:
+* Arabic vowels are optional.  In formal (religious) text, they're written, but in casual writing they are usually not.  They provide a signal to word sense, but most NLP researchers just strip them out in a normalization process.
+* Prepositions, determiners, conjunctions, and other word types may be attached to the word.  An Arabic tokenizer is typically used to separate these off.
+
+almaktab -> al maktab
+bimaktab -> bi maktab
+fimaktab -> fi maktab
+
+# Arabic-specific tools
+MADAMIRA
+Morphological analyzes and tokenizes, optimizing the two processes together, and ranking by most likely segmentation given word context.
+http://www1.cs.columbia.edu/~rambow/software-downloads/MADA_Distribution.html
+http://www.lrec-conf.org/proceedings/lrec2014/pdf/593_Paper.pdf
+
+Standard Arabic Morphological Analyzer (SAMA) (Renamed from Buckwalter Arabic Morphological Analyzer (BAMA))
+Lexicons and a perl script that output every possible morphological analysis of a word.  This is the usual go-to morphological analysis system in the literature.
+https://catalog.ldc.upenn.edu/LDC2010L01
+
+AraMorph
+Open source product similar to SAMA, written in Java.
+http://www.nongnu.org/aramorph/english/download.html
 
 # Datasets
 
