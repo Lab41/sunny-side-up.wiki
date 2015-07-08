@@ -3,14 +3,14 @@
 The good:
 * Root-and-pattern morphology allows you to determine semantically related words easily.  Typically in Arabic NLP processes, you would run the text through a morphological analyzer to break down the word into its component pieces and tell you the parts of speech.
 
-*ktb
-*kataba (he wrote)
-*maktab (office)
-*kitab (book)
+ktb
+* kataba (he wrote)
+* maktab (office)
+* kitab (book)
 
-*drs
-*darasa (he studied)
-*madrasa (a place of studying)
+drs
+* darasa (he studied)
+* madrasa (a place of studying)
 
 The bad:
 * Arabic vowels are optional.  In formal (religious) text, they're written, but in casual writing they are usually not.  They provide a signal to word sense, but most NLP researchers just strip them out in a normalization process.
