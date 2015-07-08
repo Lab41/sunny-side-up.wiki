@@ -1,0 +1,73 @@
+# Arabic-specific issues
+
+
+# Datasets
+
+***
+
+ArSENL
+http://www.oma-project.com
+ 
+“We are pleased to announce the release of the first public large scale
+ARabic SENtiment Lexicon (ArSenL) version 1.0, as part of the OMA (Opinion
+Mining for Arabic) project. ArSenL includes 157,969 entries corresponding
+to 28,780 lemmas with three sentiment scores: positive, negative and
+objective, whose sum is equal to 1….
+ 
+More details can be found in: G. Badaro; R. Baly; H. Hajj; N. Habash and
+W. El-Hajj; "A Large Scale Arabic Sentiment Lexicon for Arabic Opinion
+Mining" in Proceedings of ANLP 2014, EMNLP 2014 Doha, Qatar
+ 
+***
+
+Twitter Data set for Arabic Sentiment Analysis Data Set
+https://archive.ics.uci.edu/ml/datasets/Twitter+Data+set+for+Arabic+Sentiment+Analysis
+ 
+“2000 labelled tweets (1000 positive tweets and 1000 negative ones) on various topics such as: politics and arts. These tweets include opinions written in both  Modern Standard Arabic (MSA) and the Jordanian dialect.”
+ 
+Abdulla N. A., Mahyoub N. A., Shehab M., Al-Ayyoub M., Arabic Sentiment Analysis: Corpus-based and Lexicon-based, IEEE conference on Applied Electrical Engineering and Computing Technologies (AEECT 2013),December 3-12, 2013, Amman, Jordan.
+ 
+***
+
+OCA: Opinion corpus for Arabic
+http://sinai.ujaen.es/en/?s=oca&submit=Search
+http://repository.dlsi.ua.es/694/1/21598_ftp.pdf
+ 
+Movie star ratings… not terribly useful, with other resources now available
+ 
+Rushdi-Saleh, Mohammed and Martín-Valdivia, M.T. and Ureña-López, L.A. and Perea-Ortega, José M. (2011) OCA: Opinion corpus for Arabic. Journal of the American Society for Information Science and Technology . ISSN 1532-2890
+ 
+***
+
+Large Arabic Book Reviews Corpus
+http://www.mohamedaly.info/datasets/labr
+ 
+“This a set of Arabic book reviews containing over 63,000 reviews. … downloaded from www.goodreads.com during the month of March 2013.”
+ 
+Book star ratings… not terribly useful, with other resources now available.
+ 
+***
+
+AWATIF / ARABSENTI
+http://lrec.elra.info/proceedings/lrec2012/pdf/1057_Paper.pdf
+http://ella.slis.indiana.edu/~mabdulma/#software
+ 
+Not available online.  (Talk to Paul)
+Words from newswire, Wikipedia, and web forums and labeled {POS,NEG,NEUT}
+ 
+***
+
+Linguistic Inquiry and Word Count (LIWC) – Arabic Dictionary
+http://www.liwc.net/
+ 
+TRANSLATED FROM ENGLISH, NOT EMPIRICALLY VALIDATED.
+ 
+***
+
+The Arabic Modality Lexicon (AML) v1.0
+http://www.rania-alsabbagh.com/publications-and-resources.html
+Direct Link: http://www.rania-alsabbagh.com/amlv1.html
+ 
+“The Arabic Modality Lexicon (AML) v1.0 is a manually compiled lexicon of Arabic modality triggers (i.e. words and phrases that convey modality)…. 7535 entries…”
+ 
+Rania Al-Sabbagh, Jana Diesner and Roxana Girju. (2013). Using the Semantic-Syntactic Interface for Reliable Arabic Modality Annotation.
