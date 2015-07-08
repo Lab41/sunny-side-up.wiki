@@ -3,28 +3,25 @@
 The good:
 * Root-and-pattern morphology allows you to determine semantically related words easily.  Typically in Arabic NLP processes, you would run the text through a morphological analyzer to break down the word into its component pieces and tell you the parts of speech.
 
-ktb
+k-t-b
 * kataba (he wrote)
 * maktab (office)
 * kitab (book)
 
-drs
+d-r-s
 * darasa (he studied)
 * madrasa (a place of studying)
 
 The bad:
-* The semantic field may cause problems in a character-based NN system.  We saw one system tested on English and Chinese.  English and Chinese both have concatenative systems where "morphemes" (bits of the word that have meaning) are added to the end of the word (cat+s=cats). Bits of meaning can be interspersed with the Arabic word.  A possible hack is to shift these characters to the end of the word to treat it like a suffix.  The right way to do it is probably a NN architecture with short term memory.
-* Arabic vowels are optional in written text.  In formal (religious) text, they're written, but in casual writing they are usually not.  They provide a signal to word sense, tense, and aspect, but most NLP researchers just strip them out in a normalization process.
-* Those Arabic vowels are often used as part of the pattern in the root and pattern system.  
-* Prepositions, determiners, conjunctions, and other word types may be attached to the word.  An Arabic tokenizer is typically used to separate these off.
+* The semantic field may cause problems in a character-based NN system.  We saw one system tested on English and Chinese.  English and Chinese both have concatenative systems where "morphemes" (bits of the word that have meaning) are added to the end of the word (dog+s=dogs). Bits of meaning can be interspersed with the Arabic word (k-t-b+a-a=kataba).  A possible hack is to shift these characters to the end of the word to treat it like a suffix (ktbaa).  The right way to do it is probably a NN architecture with short term memory.
+* Arabic vowels are optional in written text.  In formal (religious) text, they're written, but in casual writing they are usually not.  The vowels provide a signal to word sense, tense, and aspect, but most NLP researchers just strip them out in a normalization process.  So this makes kataba and kitab sometimes look the same.
+* Prepositions, determiners, conjunctions, and other word types may be attached to the word as prefixes.  An Arabic tokenizer is typically used to separate these off.
 
 1. bimaktab (in an office - bi+maktab) 
 2. almaktab (the office - al+maktab)
 3. bilmaktab (in the office - bi+al+maktab)
 
-While 
-
-# Arabic-specific tools
+# Arabic NLP tools
 MADAMIRA
 Morphological analyzes and tokenizes in one pass, optimizing the two processes together, and ranking by most likely segmentation given word context.
 http://www1.cs.columbia.edu/~rambow/software-downloads/MADA_Distribution.html
@@ -38,7 +35,7 @@ AraMorph
 Open source product similar to SAMA, written in Java.  (I haven't used it.)
 http://www.nongnu.org/aramorph/english/download.html
 
-# Datasets
+# Arabic Sentiment Datasets
 
 ***
 
@@ -107,3 +104,8 @@ Direct Link: http://www.rania-alsabbagh.com/amlv1.html
 “The Arabic Modality Lexicon (AML) v1.0 is a manually compiled lexicon of Arabic modality triggers (i.e. words and phrases that convey modality)…. 7535 entries…”
  
 Rania Al-Sabbagh, Jana Diesner and Roxana Girju. (2013). Using the Semantic-Syntactic Interface for Reliable Arabic Modality Annotation.
+
+*** 
+
+CASL's Tweet dataset
+(Talk to Paul)
