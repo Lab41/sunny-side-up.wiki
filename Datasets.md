@@ -23,6 +23,14 @@ From researchers at Xi'an Jiaotong university, shared with UC Irvine's machine l
 * Has more user metadata, apparently including full following-follower information.
 * Subject to UCI machine Learning Rpository's usage/citation guidelines [https://archive.ics.uci.edu/ml/citation_policy.html]
 
+### [NLPIR 5 million Weibo](http://www.nlpir.org/?action-viewnews-itemid-299) (zh)
+
+From researchers at BIT.
+* 5 million Sina Weibo posts
+* SQL format
+* Use limited to research and teaching; commercial usage prohibited.
+* Slow connection to server; I have not yet successfully completed a download.
+
 ## Medium-length documents
 
 Surprisingly, it's harder to find publicly available corpora of medium-length texts in Chinese that aren't just news articles or other formal written genres. There are citations for corpora of product reviews and short documents, but accessing them has proved difficult.  
@@ -44,3 +52,18 @@ Small corpus of product reviews, maintained by Tan Songbo (Chinese Academy of Sc
 * Not currently accessible
 * Limited to academic use
 
+### [Mandarin Chinese News Text](https://catalog.ldc.upenn.edu/LDC95T13) (LDC)
+
+* 250 million Chinese character corpus (hundreds of thousands of documents)
+* News text from People's Daily, Xinhua newswire, China Radio International
+* $500.00 for non-members
+
+### [GALE Phase 1 Chinese Blog Parallel Text](https://catalog.ldc.upenn.edu/LDC2008T06) (LDC)
+
+* 277 blog posts in Chinese and translated to English.
+* $1500.00 for non-members
+
+### [Sogou News](http://www.sogou.com/labs/dl/c.html) (zh)
+
+* Tens of thousands of news documents from the Sogou news page.
+* Licensed for free non-commercial use ([http://www.sogou.com/labs/dl/license_en.html](license) [en])
