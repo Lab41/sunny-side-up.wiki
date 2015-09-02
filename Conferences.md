@@ -20,5 +20,6 @@ MLConf | Sep 18 | | Atlanta
 [Deep Learning Summit](https://www.re-work.co/events) | Sep 24-25 | London | The Deep Learning Innovation Summit is the next revolution in artificial intelligence. Explore the impact of image & speech recognition as a disruptive trend in business and industry. How can multiple levels of representation and abstraction help to make sense of data such as images, sound, and text.
 **OCT 2015** | | |
 **NOV 2015** | | |
+LT-Accelerate | Nov 24-25 | Brussels |
 **DEC 2015** | | |
 NIPS 2015 | Dec 7-12 | Montreal | 
