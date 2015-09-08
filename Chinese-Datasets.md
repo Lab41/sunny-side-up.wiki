@@ -41,7 +41,7 @@ Small corpus of blog posts with annotations of emotion and sentiment at document
 
 * 1,500 blog posts (11k paragraphs, 35k sentences)
 * annotated for 3-way polarity, real-valued scores on 8 emotion categories
-* Has been publicly released [http://a1-www.is.tokushima-u.ac.jp/member/ren/Ren-CECps1.0/Ren-CECps1.0.html], but is not currently accessible through that link. Fuji Ren can be contacted for a license agreement.
+* Has been publicly released [http://a1-www.is.tokushima-u.ac.jp/member/ren/Ren-CECps1.0/Ren-CECps1.0.html], but is not currently accessible through that link. Fuji Ren can be contacted (ren@is.tokushima-u.ac.jp) for a license agreement.
 
 ### ChnSentiCorp
 
