@@ -59,6 +59,8 @@ deep machine learning field and some perspective into how it may evolve.
   - Modern practical deep networks (used in industry currently, mostly supervised learning)
   - Deep learning research (looking forward, mostly unsupervised learning) and some chapters have moved around or been split accordingly. 
 
+- [A Primer on Neural Network Models for Natural Language Processing](http://u.cs.biu.ac.il/~yogo/nnlp.pdf): A pamphlet/primer by Yoav Goldberg.
+  - Introduces MLPs (including convolutional neural nets) and recurrent/recursive architectures for document classification as well as structured output prediction
 
 ### Classes
 - Stanford CS231n: [Convolutional Neural Networks for Visual Recognition](http://cs231n.github.io): During the 10-week course, students will learn to implement, train and debug their own neural networks and gain a detailed understanding of cutting-edge research in computer vision. We will focus on teaching how to set up the problem of image recognition, the learning algorithms (e.g. backpropagation), practical engineering tricks for training and fine-tuning the networks and guide the students through hands-on assignments and a final course project.
