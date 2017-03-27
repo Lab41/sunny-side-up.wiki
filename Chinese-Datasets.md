@@ -70,7 +70,7 @@ Small corpus of product reviews, maintained by Tan Songbo (Chinese Academy of Sc
 
 ### [Anacode Chinese NLP API Web Data](https://api.anacode.de/web-data/)
 
-Articles and user-generated content scraped from major Chinese domains, incl. texts and relevant metadata (date, author, source etc.). Maintained and regularly updated by [Anacode GmbH](https://api.anacode.de/landing/).
+Articles and user-generated content scraped from major Chinese domains, incl. texts and relevant metadata (date, author, source etc.). Maintained and regularly updated by [Anacode GmbH](http://anacode.de/).
 
  * More than 10 industries (automotive, health, cosmetics etc.)
  * Data in JSON format.
