@@ -67,3 +67,12 @@ Small corpus of product reviews, maintained by Tan Songbo (Chinese Academy of Sc
 
 * Tens of thousands of news documents from the Sogou news page.
 * Licensed for free non-commercial use ([http://www.sogou.com/labs/dl/license_en.html](license) [en])
+
+### [Anacode Chinese NLP API Web Data](https://api.anacode.de/web-data/)
+
+Articles and user-generated content scraped from major Chinese domains, incl. texts and relevant metadata (date, author, source etc.). Maintained and regularly updated by Anacode GmbH.
+
+ * More than 10 industries (automotive, health, cosmetics etc.)
+ * Data in JSON format.
+ * Free access for most of the datasets
+ * Additional semantic information on datasets based on Anacode's NLP analysis.
